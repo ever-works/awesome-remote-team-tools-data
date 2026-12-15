@@ -1,6 +1,6 @@
 ## Overview
 
-Standup Tools helps remote teams run live daily standups on a shared screen. A facilitator can start with a list of names or connect Linear or ClickUp to bring each speaker’s assigned tasks into the meeting.
+Standup Tools helps remote teams run live daily standups on a shared screen. A facilitator can start with a list of names or connect a supported task tracker, including Linear and ClickUp, to bring each speaker’s assigned tasks into the meeting.
 
 ## Features
 
@@ -10,4 +10,6 @@ Standup Tools helps remote teams run live daily standups on a shared screen. A f
 
 The [sample meeting](https://standup.tools/demo) works without an account. The app has a free plan and a paid per-team subscription.
 
-![Shared speaking order and task board in Standup Tools](https://standup.tools/tour/speaker-board.webp)
+![Standup Tools games for choosing the next speaker](https://standup.tools/tour/standup-preview.jpg)
+
+![Shared speaking order and task board in Standup Tools](https://standup.tools/tour/help-speaker-board.webp)
