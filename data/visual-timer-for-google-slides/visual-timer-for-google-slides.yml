@@ -1,0 +1,32 @@
+name: "Visual Timer for Google Slides"
+description: "Free Chrome extension that turns text placeholders like <<5:00->> in Google Slides into live countdowns, stopwatches, and clocks during presentations."
+source_url: "https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc"
+category: "Time Management"
+tags:
+  - "chrome-extension"
+  - "google-workspace"
+  - "presentations"
+  - "browser-based"
+  - "simple"
+  - "privacy-first"
+featured: false
+markdown: |
+  ## Overview
+
+  Visual Timer for Google Slides is a free Chrome extension that adds live countdowns, stopwatches, and clocks directly inside Google Slides presentations for remote meetings, workshops, and timed classroom activities.
+
+  ## Features
+
+  - Type text-box placeholders such as `<<5:00->>` directly on any slide
+  - Automatically renders live countdown timers, stopwatches, or clocks in presentation mode
+  - Works in Google Slides without external timer tabs or user accounts
+
+  ## Pricing
+
+  Free, no sign-up required.
+
+  ## Links
+
+  - Chrome Web Store: <https://chromewebstore.google.com/detail/visual-timer-for-google-s/fnnbpemcahjlhihddlnbhlfnimbccghc>
+  - Companion Site: <https://visualtimer.org/>
+updated_at: "2026-12-26 03:40"
