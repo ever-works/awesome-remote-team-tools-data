@@ -1,0 +1,12 @@
+name: "Communicate"
+description: "AI support agent that answers customers from your help content, runs only the tasks you allow and hands off to a teammate when a person is needed."
+source_url: "https://communicate.so/"
+category: "Customer Support"
+tags:
+  - "customer-support"
+  - "ai-powered"
+  - "paid"
+  - "live-chat"
+icon_url: "https://icons.duckduckgo.com/ip3/communicate.so.ico"
+markdown: "## Overview\n\nCommunicate is an AI support agent. You give the assistant your help content, allow only the tasks you choose, and bring in a teammate when a customer needs a person.\n\n## Pricing\n\nPaid. There is no free plan. Activation costs $1, and plans run from $19 a month (Solo) to $299 a month (Scale).\n\n## Links\n\n- Website: <https://communicate.so/>\n"
+updated_at: "2026-12-26 18:03"
